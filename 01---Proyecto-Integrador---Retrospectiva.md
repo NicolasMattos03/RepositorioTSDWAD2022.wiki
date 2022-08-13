@@ -16,7 +16,7 @@ La verdad de mis compañeros de grupo no me puedo quejar, un 8/10, comunicación
 
 ## Modelo Retrospectiva
 
-[Link Modelo Retrospectiva (IdeaBordz.com)](https://ideaboardz.com/for/Sprint1/4511405)
+## [Link Modelo Retrospectiva (IdeaBordz.com)](https://ideaboardz.com/for/Sprint1/4511405)
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
