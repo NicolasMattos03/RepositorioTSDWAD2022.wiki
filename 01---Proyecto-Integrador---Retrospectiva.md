@@ -19,4 +19,18 @@
 ## [Link Modelo Retrospectiva (IdeaBordz.com)](https://ideaboardz.com/for/Sprint1/4511405)
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
+# Retrospectiva - Grupo 1 - Aula 33 - Jose Maria Sanabria
+
+> Mis consideraciones con respecto al grupo es que trabajar en equipo es muy importante desde un comienzo. Lograr que todos cumplan con los compromisos y obligaciones es tarea conjunta, siempre tomando en consideración de todos los participantes no es fácil.
+>Comparto con mis compañero que se pueden mejorar lo comunicacional y poder lograr que todos lleguen a sus objetivos.
+> Por lo cual también considero importante que se puedan llevar a cabo reuniones y metas para lograr los mismos. 
+
+## Modelo Retrospectiva
+
+## [Link Modelo Retrospectiva (IdeaBordz.com)](https://ideaboardz.com/for/Sprint1/4511405)
+
+
+
+
+
 
