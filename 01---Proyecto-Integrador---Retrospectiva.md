@@ -29,8 +29,11 @@
 
 ## [Link Modelo Retrospectiva (IdeaBordz.com)](https://ideaboardz.com/for/Sprint1/4511405)
 
+# Retrospectiva - Grupo 1 - Aula 33 - Celeste Ruiz
 
+Considero que como equipo logramos los objetivos propuestos. Logramos consensuar ante cada situación que se planteaba, y pudimos comprender que cada compañero tiene sus tiempos. Conformamos un gran equipo.
 
+## Modelo Retrospectiva
 
-
+## [Link Modelo Retrospectiva (IdeaBordz.com)](https://ideaboardz.com/for/Sprint1/4511405)
 
