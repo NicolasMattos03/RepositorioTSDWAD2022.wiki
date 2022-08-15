@@ -37,3 +37,11 @@ Considero que como equipo logramos los objetivos propuestos. Logramos consensuar
 
 ## [Link Modelo Retrospectiva (IdeaBordz.com)](https://ideaboardz.com/for/Sprint1/4511405)
 
+# Retrospectiva - Grupo 1 - Aula 33 - Alejandro Moreno
+
+Un equipo remoto de amplia diversidad culturar, con una excelente comunicación, respeto, y tolerancia por el compañero. Logran cumplir con los objetivos tanto individuales como grupales, aportando entre ellos su grano de sabiduría y, la moneda más valiosa del ser humano, tiempo.
+Si bien el grado de acción, debido a la diferencia de horarios, llega a ser de 24 horas, sería fundamental poder reunirnos al mismo tiempo en algún momento dado, pero son detalles que estoy seguro se lograrán pulir en su momento.
+
+## Modelo Retrospectiva
+
+## [Link Modelo Retrospectiva (IdeaBordz.com)](https://ideaboardz.com/for/Sprint1/4511405)
