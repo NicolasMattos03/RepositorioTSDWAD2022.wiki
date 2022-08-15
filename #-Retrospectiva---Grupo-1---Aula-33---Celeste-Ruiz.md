@@ -1,1 +1,0 @@
-Considero que como equipo logramos los objetivos propuestos. Logramos consensuar ante cada situación que se planteaba, y pudimos comprender que cada compañero tiene sus tiempos. Conformamos un gran equipo.
